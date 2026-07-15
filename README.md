@@ -128,21 +128,24 @@ git clone https://github.com/yourusername/Spotify-Top50-World-Analytics.git
 Open the .pbix file in Power BI Desktop.
 Refresh the dataset.
 Explore the interactive dashboard.
-📷 Dashboard Preview
+<img width="901" height="499" alt="image" src="https://github.com/user-attachments/assets/a80494a6-cb46-4179-81a9-d01d0a6a0b31" />
+
 
 Replace the placeholders below with screenshots after uploading them to your repository.
 
 📸 Dashboard Overview
 
-(Add Screenshot Here)
+
+<img width="901" height="499" alt="image" src="https://github.com/user-attachments/assets/502f3d65-b5ff-49d7-a9b3-e8f6ca8adf63" />
 
 📸 KPI Section
 
-(Add Screenshot Here)
+<img width="169" height="222" alt="image" src="https://github.com/user-attachments/assets/0306636c-2ce8-4b37-9337-7b82362b0316" />
+
 
 📸 Visualizations
+<img width="896" height="490" alt="image" src="https://github.com/user-attachments/assets/86853bf2-7a37-4a62-be48-797569b84aac" />
 
-(Add Screenshot Here)
 🎯 Learning Outcomes
 
 Through this project, I gained practical experience in:
@@ -161,12 +164,15 @@ Trend forecasting
 Machine learning recommendations
 Mobile-responsive dashboard
 Real-time dashboard refresh
-👨‍💻 Author
 
+
+👨‍💻 Author
 Bhhumika Sain
 
 Aspiring Data Analyst | AI Enthusiast | Power BI Developer
 
-LinkedIn: Add your LinkedIn profile
-GitHub: 
+LinkedIn: https://www.linkedin.com/in/bhumika-sain-b22b63290
+
+GitHub: https://github.com/bhoomiiiiis
+
 Email: bhumikasain39@gmail.com
