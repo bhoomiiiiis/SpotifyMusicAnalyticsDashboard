@@ -2,7 +2,7 @@
 
 A comprehensive Power BI Dashboard that analyzes Spotify's Top-50 World music chart data to uncover insights into song popularity, artist performance, album characteristics, and music trends. This project demonstrates data cleaning, data modeling, DAX, and interactive dashboard design using Microsoft Power BI.
 
-📌 Project Overview
+📌 Project Overview       
 
 The Spotify Top-50 World Analytics Dashboard transforms raw Spotify chart data into interactive visualizations that help users explore global music trends. The dashboard provides key performance indicators (KPIs), artist rankings, popularity analysis, explicit content distribution, album insights, and song duration analysis.
 
